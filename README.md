@@ -9,15 +9,31 @@
 
 The gauge uses **UDS over wired CAN** through ESP32-S3 TWAI to read tire pressures and temperatures, the factory ambient lighting palette and the dash dimming command from Volkswagen MQB controllers. BLE and Wi-Fi ELM327 adapters are optional.
 
+### 仪表预览 · Gauge displays
+
 | 四栏自定义横条 · Four custom bars | 四轮胎压与胎温 · Tire pressure and temperature |
 | --- | --- |
 | ![车速、转速、水温和进气温度 · Speed, RPM, coolant and intake temperature](docs/custom.png) | ![四轮胎压与胎温 · Direct TPMS](docs/tpms.png) |
-| **原车氛围灯色板 · Factory ambient lighting palette** | **自动亮度设置 · Automatic backlight settings** |
+| **挡位与转速 · Gear and RPM** | **G 值与姿态 · G-force and attitude** |
+| ![亮红色挡位数字 3 · Bright red third gear](docs/gear.png) | ![水平仪 · Attitude indicator](docs/motion.png) |
+| **水温与油温双 Bar · Coolant and oil** | **增压绝对压力与进气温度 · Absolute boost and intake temperature** |
+| ![双横条温度表 · Temperature bars](docs/temperature.png) | ![增压与进气 · Boost and intake](docs/boost.png) |
+| **电压与电流 · Battery voltage and current** | **油门与制动 · Accelerator and brakes** |
+| ![电池状态 · Battery status](docs/voltage.png) | ![踏板行程与制动压力 · Pedal travel and brake pressure](docs/pedal.png) |
+| **油温曲线 · Oil temperature trend** | **页面选择 · Visible pages** |
+| ![油温变化 · Oil temperature history](docs/trend.png) | ![选择常用页面 · Choose visible pages](docs/pages.png) |
+
+### 颜色与设置 · Colors and settings
+
+| 原车氛围灯色板 · Factory ambient lighting palette | 自动亮度设置 · Automatic backlight settings |
+| --- | --- |
 | ![30 色示例 · 30-color example](docs/palette.png) | ![自动亮度与上下限 · Automatic dimming and limits](docs/brightness.png) |
-| **水温与油温 · Coolant and oil** | **挡位与转速 · Gear and RPM** |
-| ![大 Bar 温度表 · Temperature bars](docs/temperature.png) | ![默认挡位页 · Gear and RPM](docs/gear.png) |
-| **G 值与姿态 · G-force and attitude** | **设置菜单 · Settings** |
-| ![水平仪 · Attitude indicator](docs/motion.png) | ![设置主菜单 · Settings menu](docs/settings.png) |
+| **设置菜单 · Settings** | **页面设置 · Page settings** |
+| ![设置主菜单 · Settings menu](docs/settings.png) | ![大 Bar 风格与启动页面 · Bar style and startup page](docs/page-settings.png) |
+
+在「设置 → 页面设置 → 挡位数字颜色」选择红色，即可得到上图的亮红色挡位数字。
+
+To match the bright red gear digit above, select red under *Settings → Page settings → Gear digit color*.
 
 以上截图由固件绘图代码使用模拟数据渲染。  
 These previews use the firmware renderer with simulated data. The displayed rates are illustrative.
